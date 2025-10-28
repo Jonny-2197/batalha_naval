@@ -153,6 +153,7 @@ int main() {
             tiros++;
 
             if (tabOculto[x][y] == NAVIO) {
+                cout << "Falta-te " << naviosRestantes - 1<< endl;
                 cout << "Acertaste com sorte!\n";
                 tabVisivel[x][y] = ACERTO;
                 tabOculto[x][y] = VAZIO;
